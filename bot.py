@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 飞书 Claude Code Bot — 通过 AxonHub + Claude Code CLI 实现完整 Claude Code 能力
-GitHub: https://github.com/<your-username>/feishu-claude-code-bot
+GitHub: https://github.com/whalemalus/feishu-claude-code-bot
 """
 
 import json
