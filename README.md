@@ -2,6 +2,8 @@
 
 > **把 Claude Code 塞进飞书 —— 你的 AI 编程助手，现在随时随地可用。**
 
+[English](README.en.md) | [中文](README.md)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-green.svg)](https://www.python.org/)
 [![Docker](https://img.shields.io/badge/Docker-Ready-blue.svg)](https://www.docker.com/)
